@@ -1,4 +1,4 @@
-ph-tracy_rp2350
+pH-Tracy_rp2350
 ===============
 
 Firmware and hardware design of the 9618S-10D pH electrode direct logger

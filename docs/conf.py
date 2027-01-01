@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026-2027 Kazuhiko Sugimoto, Ichiro Terashima
-"""Sphinx configuration of the ph-tracy_rp2350 documentation (built on Read the Docs).
+"""Sphinx configuration of the pH-Tracy_rp2350 documentation (built on Read the Docs).
 
 The documentation has two sources, and this file prepares both before Sphinx reads the pages:
 
@@ -25,7 +25,7 @@ ROOT = DOCS.parent
 GENERATED = DOCS / "_generated"
 DOXYGEN = DOCS / "_doxygen"
 
-project = "ph-tracy_rp2350"
+project = "pH-Tracy_rp2350"
 author = "Kazuhiko Sugimoto, Ichiro Terashima"
 copyright = "2026-2027, Kazuhiko Sugimoto, Ichiro Terashima"
 # The version is the one the firmware prints (FW_VERSION in main.c).
@@ -35,7 +35,7 @@ extensions = ["myst_parser", "breathe"]
 myst_heading_anchors = 3
 exclude_patterns = ["_build", "_doxygen"]
 html_theme = "furo"
-html_title = f"ph-tracy_rp2350 {release}"
+html_title = f"pH-Tracy_rp2350 {release}"
 
 #: The programs documented from their source: Doxygen project name -> source file.
 PROGRAMS = {"ph_logger": "main.c", "ph_test": "ph_test.c"}

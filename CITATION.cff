@@ -1,9 +1,9 @@
-# Citation data of ph-tracy_rp2350 (Citation File Format, https://citation-file-format.github.io/).
+# Citation data of pH-Tracy_rp2350 (Citation File Format, https://citation-file-format.github.io/).
 # GitHub shows it under "Cite this repository"; Zenodo reads it when a release is archived.
 cff-version: 1.2.0
 message: "If you use this firmware or hardware design, please cite it using the data below."
 type: software
-title: "ph-tracy_rp2350: firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2)"
+title: "pH-Tracy_rp2350: firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2)"
 abstract: >-
   Firmware and hardware design of a logger that reads a HORIBA 9618S-10D micro pH electrode
   (glass electrode, reference electrode and thermistor in one probe) directly. The circuit is an

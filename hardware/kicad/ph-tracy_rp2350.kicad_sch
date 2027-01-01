@@ -7,7 +7,7 @@
 	(title_block
 		(title "9618S-10D pH electrode direct logger")
 		(rev "1.00")
-		(company "ph-tracy_rp2350")
+		(company "pH-Tracy_rp2350")
 		(comment 1 "Copyright (C) 2026-2027 Kazuhiko Sugimoto, Ichiro Terashima. Licence: GPL-3.0-only")
 	)
 	(lib_symbols
