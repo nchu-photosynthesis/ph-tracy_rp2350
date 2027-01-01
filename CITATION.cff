@@ -26,6 +26,8 @@ authors:
 version: "1.00"
 date-released: "2027-01-01"
 license: GPL-3.0-only
+# DOI of all versions at Zenodo. It always leads to the newest version.
+doi: 10.5281/zenodo.25866775
 repository-code: "https://github.com/nchu-photosynthesis/ph-tracy_rp2350"
 url: "https://ph-tracy-rp2350.readthedocs.io/"
 keywords:

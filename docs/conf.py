@@ -76,7 +76,7 @@ def copy_documents():
     if GENERATED.exists():
         shutil.rmtree(GENERATED)
     folder_link = re.compile(r"\[(`[^`\]]+`)\]\([^)\s]*/\)")
-    for src in [ROOT / "README.md", ROOT / "LICENSE", *sorted((ROOT / "hardware").glob("*.*")),
+    for src in [ROOT / "README.md", ROOT / "LICENSE", ROOT / "CITATION.cff", *sorted((ROOT / "hardware").glob("*.*")),
                 *sorted((ROOT / "hardware" / "kicad").glob("*.kicad_*")), *sorted((ROOT / "usage").glob("*.*"))]:
         if not src.is_file():
             continue

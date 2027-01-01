@@ -1,5 +1,7 @@
 # ph-tracy_rp2350
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866775.svg)](https://doi.org/10.5281/zenodo.25866775)
+
 Firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2).
 
 This repository is the device side of the pH-Tracy logger. A HORIBA 9618S-10D micro pH electrode (glass electrode, reference electrode and thermistor in one probe) is read directly. The circuit is an LMP7721 buffer, two ADS1115 ADCs and a Raspberry Pi Pico 2 (RP2350). The Pico 2 sends **one line every 0.1 s** to the PC over USB serial: the electrode voltage and the temperature. The firmware is written in C on the Raspberry Pi Pico SDK.
@@ -35,6 +37,7 @@ Version 1.00. The [version history](https://github.com/nchu-photosynthesis/ph-tr
 | `ph_test.c` | ph_test, the hardware check program |
 | `CMakeLists.txt` | Build settings for both programs (opens as is in the Raspberry Pi Pico extension for VS Code) |
 | `pico_sdk_import.cmake` | Loads the Pico SDK (copied from the SDK) |
+| `CITATION.cff` | Citation data: title, authors and DOI (see [Citation](#citation)) |
 | `serial_term.ps1` | A minimal serial terminal for Windows PowerShell, for when Tera Term is not installed |
 | `hardware/` | Hardware design: schematic (SVG and KiCad), parts list, board layout, assembly guide and case drilling |
 | `usage/` | One-page procedure for starting and finishing a measurement, to print and keep next to the logger: [`start_stop_procedure.pdf`](usage/start_stop_procedure.pdf) (A4), made from [`start_stop_procedure.html`](usage/start_stop_procedure.html) |
@@ -327,6 +330,12 @@ The documentation is published on [Read the Docs](https://about.readthedocs.com/
 python -m pip install -r docs/requirements.txt
 python -m sphinx -b html docs docs/_build/html
 ```
+
+## Citation
+
+If you use this firmware or hardware design, please cite it by its DOI: [10.5281/zenodo.25866775](https://doi.org/10.5281/zenodo.25866775). This DOI stands for all versions and leads to the newest one; version 1.00 itself is [10.5281/zenodo.25866776](https://doi.org/10.5281/zenodo.25866776). Each release is archived at [Zenodo](https://zenodo.org/). The citation data is in [`CITATION.cff`](CITATION.cff); on GitHub, **Cite this repository** shows it in APA and BibTeX form.
+
+The PC program pH-Tracy has its own DOI: [10.5281/zenodo.25866762](https://doi.org/10.5281/zenodo.25866762).
 
 ## Licence
 
