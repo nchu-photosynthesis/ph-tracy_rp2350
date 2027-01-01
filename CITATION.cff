@@ -1,0 +1,38 @@
+# Citation data of ph-tracy_rp2350 (Citation File Format, https://citation-file-format.github.io/).
+# GitHub shows it under "Cite this repository"; Zenodo reads it when a release is archived.
+cff-version: 1.2.0
+message: "If you use this firmware or hardware design, please cite it using the data below."
+type: software
+title: "ph-tracy_rp2350: firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2)"
+abstract: >-
+  Firmware and hardware design of a logger that reads a HORIBA 9618S-10D micro pH electrode
+  (glass electrode, reference electrode and thermistor in one probe) directly. The circuit is an
+  LMP7721 buffer, two ADS1115 ADCs and a Raspberry Pi Pico 2 (RP2350). The Pico 2 sends the
+  electrode voltage and the temperature to the PC every 0.1 s over USB serial. The firmware is
+  written in C on the Raspberry Pi Pico SDK. The repository holds the recording program
+  (ph_logger), a hardware check program (ph_test), and the hardware design: schematic, parts list,
+  board layout, assembly guide and case drilling template. The PC program that records the output
+  and converts it to pH is in the companion repository ph-tracy (pH-Tracy).
+authors:
+  - family-names: Sugimoto
+    given-names: Kazuhiko
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: sugimoto@nchu.edu.tw
+  - family-names: Terashima
+    given-names: Ichiro
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: terashimaichiro@nchu.edu.tw
+    orcid: "https://orcid.org/0000-0001-7680-9867"
+version: "1.00"
+date-released: "2027-01-01"
+license: GPL-3.0-only
+repository-code: "https://github.com/nchu-photosynthesis/ph-tracy_rp2350"
+url: "https://ph-tracy-rp2350.readthedocs.io/"
+keywords:
+  - pH
+  - pH electrode
+  - data logger
+  - Raspberry Pi Pico 2
+  - RP2350
+  - firmware
+  - open hardware
