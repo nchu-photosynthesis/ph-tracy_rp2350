@@ -333,7 +333,11 @@ python -m sphinx -b html docs docs/_build/html
 
 ## Citation
 
-If you use this firmware or hardware design, please cite it by its DOI: [10.5281/zenodo.25866775](https://doi.org/10.5281/zenodo.25866775). This DOI stands for all versions and leads to the newest one; version 1.00 itself is [10.5281/zenodo.25866776](https://doi.org/10.5281/zenodo.25866776). Each release is archived at [Zenodo](https://zenodo.org/). The citation data is in [`CITATION.cff`](CITATION.cff); on GitHub, **Cite this repository** shows it in APA and BibTeX form.
+If you use this firmware or hardware design, please cite the version you used. For version 1.00:
+
+> Sugimoto K, Terashima I (2027) ph-tracy_rp2350: firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2). Version 1.00. Zenodo. <https://doi.org/10.5281/zenodo.25866776>
+
+To refer to it without a version, leave out "Version 1.00." and use the DOI [10.5281/zenodo.25866775](https://doi.org/10.5281/zenodo.25866775), which stands for all versions and leads to the newest one. Each release is archived at [Zenodo](https://zenodo.org/). The citation data is in [`CITATION.cff`](CITATION.cff); on GitHub, **Cite this repository** shows it in APA and BibTeX form.
 
 The PC program pH-Tracy has its own DOI: [10.5281/zenodo.25866762](https://doi.org/10.5281/zenodo.25866762).
 
