@@ -11,6 +11,7 @@ This circuit reads a HORIBA 9618S-10D (a micro electrode with a glass electrode,
 | `parts_list_one_unit.pdf` | Parts for one unit with prices (one A4 landscape page) |
 | `assembly_guide.md`, `layout_1_component_side.svg`, `layout_2_back_bare_wires.svg`, `layout_3_back_insulated_wires.svg` | Placement and wiring of the parts on the 5×7 cm board (with hole names) |
 | `case_drilling.md`, `case_drilling_template_1590B.svg` | Holes in the case (the drawing is a full-size A4 template) |
+| `ph-tracy.jpg` | Photo of a finished unit in its case, with the lid off |
 | `design_notes.md` | This file |
 
 ![Schematic](schematic.svg)

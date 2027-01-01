@@ -7,6 +7,7 @@ How to build one unit on the 5×7 cm double-sided prototyping board. The hole na
 | `layout_1_component_side.svg` | Where the parts go (seen from the component side) |
 | `layout_2_back_bare_wires.svg` | Wiring of the bare wires (tinned-copper wire) on the back |
 | `layout_3_back_insulated_wires.svg` | Wiring of the insulated wires on the back |
+| `ph-tracy.jpg` | Photo of a finished unit in its case (section 8) |
 
 ![Part placement](layout_1_component_side.svg)
 
@@ -186,6 +187,10 @@ After power-on, 3V3A must be about 3.2–3.3 V and VMID (A8) about 1.0–1.05 V.
 - Raise the board on four **M2×9 mm hex brass standoffs (female–female)**, fixed with eight M2×5 mm screws from above and from below. The holes in the corners of the board are about 2 mm in diameter, so only M2 fits. Do not enlarge them.
 - The standoffs must not touch the solder joints near the corners, above all near **X18 (Pico pin 40, 5 V)** and A18 (GND). Keep the solder low there and stick insulating tape on the back of the board.
 - Keep the edge of the board about 8 mm from the inside of side B, clear of the screw posts. The positions are in `case_drilling.md` and in ③ of `case_drilling_template_1590B.svg`.
+
+![A finished unit in its case, with the lid off](ph-tracy.jpg)
+
+A finished unit. J1 (BNC) is at the left, with the air wire to pin 1 of U1; J2 is below it; the USB cable leaves at the right.
 
 ## 9. USB isolator (Adafruit 2107)
 

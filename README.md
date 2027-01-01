@@ -4,6 +4,8 @@
 
 Firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2).
 
+![The logger in its case, with the lid off](hardware/ph-tracy.jpg)
+
 This repository is the device side of the pH-Tracy logger. A HORIBA 9618S-10D micro pH electrode (glass electrode, reference electrode and thermistor in one probe) is read directly. The circuit is an LMP7721 buffer, two ADS1115 ADCs and a Raspberry Pi Pico 2 (RP2350). The Pico 2 sends **one line every 0.1 s** to the PC over USB serial: the electrode voltage and the temperature. The firmware is written in C on the Raspberry Pi Pico SDK.
 
 The repository holds two programs and the hardware design:
@@ -63,6 +65,7 @@ All design files are in [`hardware/`](hardware/).
 | [`layout_3_back_insulated_wires.svg`](hardware/layout_3_back_insulated_wires.svg) | Figure 3: insulated wires on the back side (mirrored view), numbered 1–14 as in the assembly guide |
 | [`case_drilling.md`](hardware/case_drilling.md) | Case drilling: hole sizes and positions, dimensions for the fit, points to watch, checks after mounting |
 | [`case_drilling_template_1590B.svg`](hardware/case_drilling_template_1590B.svg) | 1:1 drilling template for the Hammond 1590B case, A4 portrait |
+| [`ph-tracy.jpg`](hardware/ph-tracy.jpg) | Photo of a finished unit in its case, with the lid off |
 
 Prices are in New Taiwan dollars, with US dollars beside them. The US$ values are converted at US$1 = NT$33.06 (x-rates.com, 2026-12-07) and are a guide only.
 
