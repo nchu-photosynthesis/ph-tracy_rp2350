@@ -1,7 +1,7 @@
 # Citation data of pH-Tracy_rp2350 (Citation File Format, https://citation-file-format.github.io/).
 # GitHub shows it under "Cite this repository"; Zenodo reads it when a release is archived.
 cff-version: 1.2.0
-message: "If you use this firmware or hardware design, please cite it using the data below."
+message: "If you use this firmware or hardware design, please cite it using the data below. Corresponding authors: Kazuhiko Sugimoto, Ichiro Terashima."
 type: software
 title: "pH-Tracy_rp2350: firmware and hardware design of the 9618S-10D pH electrode direct logger (Raspberry Pi Pico 2)"
 abstract: >-
@@ -14,6 +14,17 @@ abstract: >-
   board layout, assembly guide and case drilling template. The PC program that records the output
   and converts it to pH is in the companion repository ph-tracy (pH-Tracy).
 authors:
+  - family-names: Sugimoto
+    given-names: Kazuhiko
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: sugimoto@nchu.edu.tw
+  - family-names: Terashima
+    given-names: Ichiro
+    affiliation: "Institute of Molecular Biology, National Chung Hsing University"
+    email: terashimaichiro@nchu.edu.tw
+    orcid: "https://orcid.org/0000-0001-7680-9867"
+# Corresponding authors.
+contact:
   - family-names: Sugimoto
     given-names: Kazuhiko
     affiliation: "Institute of Molecular Biology, National Chung Hsing University"
