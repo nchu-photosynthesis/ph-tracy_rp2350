@@ -10,7 +10,7 @@ The repository holds two programs and the hardware design:
 - **ph_test** (`ph_test.c`) checks the wiring and assembly of a newly built board.
 - **[`hardware/`](hardware/)** holds the schematic, the parts list with prices, the board layout, the assembly guide and the case drilling template. See [Hardware design](#hardware-design) for what each file is.
 
-Version 1.00.
+Version 1.00. The [version history](https://github.com/nchu-photosynthesis/ph-tracy_rp2350/wiki/Version-history) in the wiki lists the versions and has the UF2 files of each one, ready to flash.
 
 ![Schematic, from the electrode to the PC](hardware/schematic.svg)
 
@@ -138,6 +138,8 @@ If you already have the Pico SDK and an `arm-none-eabi-gcc` toolchain without th
 The build makes `build/ph_logger.uf2` (recording) and `build/ph_test.uf2` (hardware check). Both build without warnings (`-Wall -Wextra`).
 
 ## Flashing
+
+The build writes the UF2 files into `build/`. Ready-made files of each version (`ph_test_1.00.uf2`, `ph_logger_1.00.uf2`) can be downloaded from the [version history](https://github.com/nchu-photosynthesis/ph-tracy_rp2350/wiki/Version-history) in the wiki.
 
 1. Hold the BOOTSEL button on the Pico 2 and plug the USB cable into the PC.
 2. A drive named `RP2350` appears.
