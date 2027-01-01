@@ -1,0 +1,51 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+_deps/
+compile_commands.json
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# Recorded data and serial logs
+*.csv
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+logs/
+
+# Documentation build
+docs/_build/
+docs/_generated/
+docs/_doxygen/
+
+# Scripts that redraw the figures, make the parts list and print the procedure page: development
+# tools, kept on the development PC only. They are not needed to build or run the firmware.
+hardware/scripts/
+usage/make_pdf.sh
+
+# Japanese translations of the documents, kept on the development PC only
+Japanese_docs/
+
+# KiCad: files that KiCad writes for one PC or one session
+hardware/kicad/*.kicad_prl
+hardware/kicad/*-backups/
+hardware/kicad/fp-info-cache
+hardware/kicad/_autosave-*
+hardware/kicad/*.lck

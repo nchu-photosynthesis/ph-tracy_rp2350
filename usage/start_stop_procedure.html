@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-only
+     Copyright (C) 2026-2027 Kazuhiko Sugimoto, Ichiro Terashima -->
+<html lang="en"><head><meta charset="utf-8"><title>Starting and finishing a measurement</title>
+<style>
+@page { size: A4 portrait; margin: 13mm 16mm 11mm; }
+html, body { margin: 0; }
+body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 10pt; line-height: 1.4; color: #1d1d1d; }
+h1 { font-size: 16pt; margin: 0 0 1mm; }
+.sub { color: #555; font-size: 9.5pt; margin: 0 0 3mm; padding-bottom: 2.5mm; border-bottom: 1.5px solid #333; }
+h2 { font-size: 12.5pt; margin: 4.5mm 0 1.5mm; padding-left: 2.5mm; border-left: 4px solid #2e6fb5; }
+ol, ul { margin: 0; padding-left: 7mm; }
+li { margin: 0 0 1mm; }
+li ul { margin-top: .6mm; padding-left: 5mm; }
+li ul li { margin-bottom: .4mm; }
+b { font-weight: 700; }
+.btn { font-weight: 700; white-space: nowrap; }
+code { font-family: "Consolas", "Menlo", monospace; font-size: 9.5pt; background: #f0f0f0; padding: 0 1mm; border-radius: 2px; }
+.note { margin-top: 2mm; padding: 2mm 3mm; background: #fff4e5; border: 1px solid #f0b46a; border-radius: 2mm; }
+</style></head>
+<body>
+<h1>9618S direct logger: starting and finishing a measurement</h1>
+<p class="sub">The logger is powered only through USB (there is no power switch). Plugging in USB turns it on; unplugging USB turns it off.</p>
+
+<div class="note"><b>The order does not matter.</b> USB and the electrode's plugs (the BNC in J1 and the 3.5 mm plug in J2) can be plugged and unplugged in any order, with the power on or off. pH-Tracy can be started before or after USB is plugged in.</div>
+
+<h2>Starting (one way to do it)</h2>
+<ol>
+<li>Touch the metal case to discharge static electricity from your body. Plug the pH electrode's BNC into J1, then push and turn it to lock. Push the 3.5 mm temperature plug all the way into J2.</li>
+<li>Plug in USB (PC → USB isolator → logger). This turns the power on.</li>
+<li>On the PC, start pH-Tracy, select the port and click <span class="btn">● Start recording</span>.</li>
+<li>If both pH and temperature show values, everything is working.
+  <ul>
+  <li>If the values stay blank or <code>ERR</code> keeps appearing, check that both plugs are fully in. If that does not help, unplug USB, wait a few seconds and plug it in again.</li>
+  <li>With the lid open, the Pico's LED also helps: steady on means normal; blinking means an ADC is not responding.</li>
+  </ul></li>
+<li>Put the electrode in the solution, and use the values only after the traffic light turns blue (steady). Expect to wait a few minutes.
+  <ul>
+  <li>Calibrate only after the reading has settled.</li>
+  </ul></li>
+</ol>
+
+<h2>Finishing</h2>
+<ol>
+<li>On the PC, click <span class="btn">■ Stop recording</span>. This closes the file. If USB is unplugged during a recording, the program keeps the file open, waits, and continues in the same file when USB is back.</li>
+<li>Rinse the electrode and store it as its instruction manual says. To remove it, turn the BNC to unlock it, and pull the 3.5 mm plug by the plug, not by the cable.</li>
+<li>USB and the electrode can stay plugged in or be unplugged, in any order.</li>
+</ol>
+
+<h2>Leaving USB plugged in</h2>
+<ul>
+<li><b>Leaving it plugged in is fine.</b> The current draw is a few tens of mA or less, and staying powered does not harm the parts.</li>
+<li>While the power is on, the electrode can also stay connected and sit in its storage solution. The input current is then in the fA range, which does not affect the electrode.</li>
+<li>For the next measurement, just click <span class="btn">● Start recording</span>.
+  <ul>
+  <li>The Pico keeps measuring, so there is no need to replug USB.</li>
+  <li><code>pico_t_s</code> is the time since the Pico started, so it begins at a large value. <code>datetime</code> is the PC clock, so the record is not affected.</li>
+  </ul></li>
+</ul>
+<div class="note"><b>Long time without power:</b> Turning off the PC often turns off the USB power too. The electrode can stay connected. If the logger will be without power for a long time, unplug the electrode: without power, a small current (about 1 nA at most) can flow through it.</div>
+
+<h2>When USB must be unplugged and plugged in again</h2>
+<p style="margin:0">Only when values stop appearing and <code>ERR</code> keeps appearing (an ADC is not responding). Unplug USB, wait a few seconds and plug it in again.</p>
+</body></html>

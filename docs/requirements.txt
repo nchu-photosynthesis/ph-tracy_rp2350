@@ -1,0 +1,6 @@
+# Packages for building the documentation (see docs/conf.py). Doxygen is needed too;
+# on Read the Docs it is installed by .readthedocs.yaml.
+sphinx>=7.2
+furo
+myst-parser>=2.0
+breathe>=4.35
