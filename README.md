@@ -10,7 +10,7 @@ The repository holds two programs and the hardware design:
 - **ph_test** (`ph_test.c`) checks the wiring and assembly of a newly built board.
 - **[`hardware/`](hardware/)** holds the schematic, the parts list with prices, the board layout, the assembly guide and the case drilling template. See [Hardware design](#hardware-design) for what each file is.
 
-Version 1.00. The [version history](https://github.com/nchu-photosynthesis/ph-tracy_rp2350/wiki/Version-history) in the wiki lists the versions and has the UF2 files of each one, ready to flash.
+Version 1.00. The [version history](https://github.com/nchu-photosynthesis/ph-tracy_rp2350/wiki/Version-history) in the wiki lists the versions and has the UF2 files of each one, ready to flash. The documentation is published at <https://ph-tracy-rp2350.readthedocs.io/>.
 
 ![Schematic, from the electrode to the PC](hardware/schematic.svg)
 
@@ -321,7 +321,7 @@ pH is calibrated on the PC, in the pH calibration window of pH-Tracy. It support
 
 ## Documentation
 
-The `docs/` folder is a Sphinx project for [Read the Docs](https://about.readthedocs.com/) (`.readthedocs.yaml`). It shows this README, the hardware documents, and a reference of both programs that Doxygen generates from the comments in `main.c` and `ph_test.c`. To build it yourself, install Doxygen, then:
+The documentation is published on [Read the Docs](https://about.readthedocs.com/) at <https://ph-tracy-rp2350.readthedocs.io/>. It shows this README, the hardware documents, and a reference of both programs that Doxygen generates from the comments in `main.c` and `ph_test.c`. The `docs/` folder is the Sphinx project it is built from (`.readthedocs.yaml`). To build it yourself, install Doxygen, then:
 
 ```bash
 python -m pip install -r docs/requirements.txt
